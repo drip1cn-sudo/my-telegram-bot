@@ -5,7 +5,8 @@ from telegram.ext import Application, CommandHandler, CallbackQueryHandler, Cont
 
 # কনফিগারেশন
 TOKEN = os.getenv('TOKEN', 'YOUR_BOT_TOKEN_HERE')
-ADMIN_ID = 7603707130  # আপনার আইডি এখানে দিন
+ADMIN_ID = int(os.getenv('ADMIN_ID', 7603707130))
+  # আপনার আইডি এখানে দিন
 
 # ডাটাবেস সেটআপ
 def init_db():
